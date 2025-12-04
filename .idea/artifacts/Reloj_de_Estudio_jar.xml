@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Reloj de Estudio:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Reloj_de_Estudio_jar</output-path>
+    <root id="archive" name="Reloj de Estudio.jar">
+      <element id="module-output" name="Reloj de Estudio" />
+    </root>
+  </artifact>
+</component>
